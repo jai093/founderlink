@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">FounderLink</string>
+    <string name="title_activity_main">FounderLink</string>
+    <string name="package_name">com.founderlink.app</string>
+    <string name="custom_url_scheme">com.founderlink.app</string>
+</resources>

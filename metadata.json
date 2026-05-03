@@ -1,0 +1,5 @@
+{
+  "name": "FounderLink",
+  "description": "A verified networking platform for startup founders to connect through curated events and proximity-based interactions.",
+  "requestFramePermissions": ["camera", "geolocation"]
+}
